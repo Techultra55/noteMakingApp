@@ -1,0 +1,289 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  a {
+    color: #2a7ae2;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+
+  
+  
+  /* Header styles */
+  header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px 0;
+    margin-bottom: 40px;
+  }
+  
+  header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  
+  header h1 a {
+    color: #333;
+    text-decoration: none;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+  }
+  
+  nav ul li {
+    margin-left: 20px;
+  }
+  
+  nav ul li a {
+    font-weight: 500;
+    color: #555;
+    text-decoration: none;
+  }
+  
+  nav ul li a:hover {
+    color: #000;
+  }
+  
+  /* Main content styles */
+  main {
+    min-height: calc(100vh - 200px);
+    padding-bottom: 60px;
+  }
+  
+  .blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .blog-header h2 {
+    font-size: 1.8rem;
+    color: #333;
+  }
+  
+  .compose-btn {
+    display: inline-block;
+    background-color: #2a7ae2;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+  }
+  
+  .compose-btn:hover {
+    background-color: #1c60c3;
+    text-decoration: none;
+  }
+  
+  /* Post card styles */
+  .posts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .post-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+  }
+  
+  .post-meta {
+    margin-bottom: 12px;
+  }
+  
+  .post-date {
+    color: #777;
+    font-size: 0.9rem;
+  }
+  
+  .post-title {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: #222;
+  }
+  
+  .post-excerpt {
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .post-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  .view-btn, .edit-btn, .delete-btn, .cancel-btn, .publish-btn, .back-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .view-btn {
+    background-color: #f0f0f0;
+    color: #333;
+  }
+  
+  .edit-btn {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .delete-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    font-family: inherit;
+    font-size: inherit;
+  }
+  
+  .delete-form {
+    display: inline;
+  }
+  
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .empty-state p {
+    font-size: 1.1rem;
+    color: #666;
+  }
+  
+  /* Compose page styles */
+  .compose-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+  }
+  
+  .compose-container h2 {
+    margin-bottom: 30px;
+    color: #333;
+  }
+  
+  .form-group {
+    margin-bottom: 25px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+  }
+  
+  textarea.form-control {
+    resize: vertical;
+  }
+  
+  .form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+  }
+  
+  .cancel-btn {
+    background-color: #f0f0f0;
+    color: #333;
+  }
+  
+  .publish-btn {
+    background-color: #2a7ae2;
+    color: white;
+    border: none;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+  }
+  
+  .publish-btn:hover {
+    background-color: #1c60c3;
+  }
+  
+  /* Full post page */
+  .full-post {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+  }
+  
+  .post-header {
+    margin-bottom: 25px;
+  }
+  
+  .full-post .post-title {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .post-content p {
+    margin-bottom: 20px;
+  }
+  
+  .back-btn {
+    background-color: #f0f0f0;
+    color: #333;
+  }
+
+   
+  /* Footer styles */
+  footer {
+    background-color: #333;
+    color: #f8f8f8;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  

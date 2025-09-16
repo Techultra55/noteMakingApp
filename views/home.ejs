@@ -1,0 +1,48 @@
+<%- include('partials/header') %>
+
+    <div class="blog-header">
+        <h2>Latest Posts</h2>
+        <a href="/compose" class="compose-btn">New Post</a>
+    </div>
+
+    <% if (posts.length> 0) { %>
+
+        <div class="posts">
+            <% posts.forEach((post) => { %>
+
+                <article class="post-card">
+
+                    <div class="post-meta">
+                        <span class="post-date">
+                            <%= post.date %>
+                        </span>
+                    </div>
+
+                    <h3 class="post-title">
+                        <%= post.title %>
+                    </h3>
+
+                    <p class="post-excerpt">
+                        <%= post.content.substring(0, 150) %>
+                            <% if (post.content.length> 150) { %>...<% } %>
+                    </p>
+
+                    <div class="post-actions">
+                        <a href="/posts/<%= post.id %>" class="view-btn">Read More</a>
+                        <a href="/posts/<%= post.id %>/edit" class="edit-btn">Edit</a>
+                        <form action="/posts/<%= post.id %>?_method=DELETE" method="POST" class="delete-form">
+                            <button type="submit" class="delete-btn">Delete</button>
+                        </form>
+                    </div>
+
+                </article>
+                <% }); %>
+        </div>
+
+        <% } else { %>
+            <div class="empty-state">
+                <p>No posts yet. <a href="/compose">Create your first post!</a></p>
+            </div>
+            <% } %>
+
+                <%- include('partials/footer') %>

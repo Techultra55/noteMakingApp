@@ -1,0 +1,26 @@
+<%- include('partials/header') %>
+
+<div class="compose-container">
+  <h2>Edit Post</h2>
+  
+  <form action="/posts/<%= post.id %>?_method=PUT" method="POST" class="compose-form">
+
+    <div class="form-group">
+      <label for="title">Title</label>
+      <input type="text" id="title" name="title" value="<%= post.title %>" required class="form-control">
+    </div>
+    
+    <div class="form-group">
+      <label for="content">Content</label>
+      <textarea id="content" name="content" rows="10" required class="form-control"><%= post.content %></textarea>
+    </div>
+    
+    <div class="form-buttons">
+      <a href="/" class="cancel-btn">Cancel</a>
+      <button type="submit" class="publish-btn">Update</button>
+    </div>
+    
+  </form>
+</div>
+
+<%- include('partials/footer') %>
