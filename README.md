@@ -54,7 +54,6 @@ A simple, effective, and modern note-taking application to organize your thought
     yarn start
     ```
 
-*(Adjust these steps according to your project's setup. For Python, Java, etc., describe the appropriate steps.)*
 
 ## Usage
 
