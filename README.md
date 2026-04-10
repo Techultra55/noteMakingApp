@@ -84,7 +84,7 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 ## Contact
 
 - **GitHub:** [Techultra55](https://github.com/Techultra55)
-- **Project Issues:** [Issues](https://github.com/Techultra55/noteMakingApp/issues)
+
 
 ---
 
