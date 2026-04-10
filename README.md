@@ -26,7 +26,6 @@ A simple, effective, and modern note-taking application to organize your thought
 - Optional: Dark/light mode
 - Optional: Rich text formatting
 
-*(Feel free to edit and expand on features according to your project's capabilities.)*
 
 ## Installation
 
